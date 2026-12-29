@@ -1,0 +1,15 @@
+# Local build products
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+
+# Private recordings and local secrets
+*.macro.xml
+*.user
+*.suo
+.env
+.env.*
+*.log
+.vs/
