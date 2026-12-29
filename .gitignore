@@ -5,8 +5,12 @@
 bin/
 obj/
 
-# Private recordings and local secrets
+# Private recordings, images and local secrets
 *.macro.xml
+*.png
+*.jpg
+*.jpeg
+*.zip
 *.user
 *.suo
 .env

@@ -6,5 +6,5 @@ if (!(Test-Path $csc)) { throw 'Windows .NET Framework compiler unavailable' }
 if ($LASTEXITCODE -ne 0) { throw "compile failed: $LASTEXITCODE" }
 $p=Start-Process -FilePath (Join-Path $PSScriptRoot 'SmartMacroRecorder.exe') -ArgumentList '--self-test' -Wait -PassThru
 if ($p.ExitCode -ne 0) { throw "self-test failed: $($p.ExitCode)" }
-Write-Output 'SELF_TEST=PASS (XML roundtrip, invalid coordinates, unmatched keys, native input structure, form construction; no desktop input injected)'
+Write-Output 'SELF_TEST=PASS (XML + desktop metadata + Win key + image uniqueness + invalid coordinates + unmatched keys + native input + form; no desktop input injected)'
 Get-FileHash SmartMacroRecorder.cs,SmartMacroRecorder.exe -Algorithm SHA256 | Format-Table -AutoSize
